@@ -67,6 +67,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-11-29 | 2026 | [Body of Evidence: Triangulating 3D Human Pose with Geometry-Conditioned Depth](papers/multiview-geometry/2026-boe-geometry-conditioned-depth-triangulation.md) | `skimmed` |
 | 2026-11-25 | 2026 | [MultiCam: On-the-fly Multi-Camera Pose Estimation Using Spatiotemporal Overlaps of Known Objects](papers/multiview-geometry/2026-multicam-spatiotemporal-object-camera-calibration.md) | `skimmed` |
 | 2026-11-23 | 2026 | [Multiview Multi-Person Human Mesh Recovery Under Large Scenes with Occlusions](papers/multiview-geometry/2026-mvmp-hmr-large-scenes-occlusion.md) | `skimmed` |
 | 2026-11-19 | 2026 | [TwinPose: Person-Specific Subspaces for Multi-View 3D Pose Estimation](papers/multiview-geometry/2026-twinpose-person-specific-subspaces.md) | `skimmed` |
@@ -150,6 +151,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-11-29 | 2026 | [Evidence-Aligned Benchmarking and Learning for Medical Video Language Models](papers/medical-ai/2026-medevidu-evidence-aligned-medical-video.md) | `skimmed` |
 | 2026-11-26 | 2026 | [Quantifying Rodda and Graham Gait Classification from 3D Makerless Kinematics derived from a Single-view Video in a Heterogeneous Pediatric Clinical Cohort](papers/medical-ai/2026-rodda-graham-monocular-gait-zscore.md) | `skimmed` |
 | 2026-11-23 | 2026 | [GenGait: A Transformer-Based Model for Human Gait Anomaly Detection and Normative Twin Generation](papers/medical-ai/2026-gengait-normative-twin-anomaly-detection.md) | `skimmed` |
 | 2026-11-19 | 2026 | [MotionDecipher: LLM-Assisted Clinical Interpretation of Human Motion Signals for Efficient Gait Analysis](papers/medical-ai/2026-motiondecipher-llm-clinical-gait-interpretation.md) | `skimmed` |

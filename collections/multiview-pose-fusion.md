@@ -13,6 +13,7 @@
 
 ## 关键论文
 
+- [BoE](../papers/multiview-geometry/2026-boe-geometry-conditioned-depth-triangulation.md) — 2026 arXiv：geometry-conditioned per-view joint depth + LDAT，以 target-depth masking 防止复制自身深度；CMU Panoptic 三相机 AP25 55.4（MV-SSM）→66.0，单视角可见关节深度误差 62.0→38.3 mm（TDM 消融）。依赖已知标定，无法恢复所有相机都不可见的关节，Campus 迁移较弱。
 - [Mocap-2-to-3](../papers/3d-human-pose/2026-mocap-2-to-3.md) — multi-view lifting 与 2D pretraining。
 - [Towards Balanced Multi-Modal Learning in 3D HPE](../papers/3d-human-pose/2026-balanced-multimodal-3d-hpe.md) — 多模态贡献平衡与融合优化。
 - [EgoPoseFormer v2](../papers/3d-human-pose/2026-egoposeformer-v2.md) — calibrated multi-view conditioning 与时序建模。
@@ -34,6 +35,7 @@
 
 ## 研究空白
 
+- **推断：**BoE 补充 `2D-only triangulation → depth-aware triangulation → geometry-conditioned depth refinement` 的比较层次；双360须区分 pinhole z-depth 与 spherical radial range，并按关节可见相机数量分桶，测试外参噪声、深度偏差和全部不可见时的失败；不能把固定标定下的深度/人体迭代视为 camera-human mutual refinement。
 - calibration-free fusion 与显式 camera-aware fusion 的公平比较仍不充分。
 - human-based spatiotemporal calibration 已能在**静止、已知 intrinsics** 的多相机网络中工作，但 moving camera、变化 intrinsics、fisheye/ERP 以及长序列在线 refinement 仍缺少系统验证。
 - 现有强 calibration-free benchmarks 仍大量建立在 Human3.6M、CMU Panoptic 等固定、同步实验室 camera rigs 上；真正 unseen camera layout、moving camera、变化 intrinsics 与 outdoor high-speed 场景验证仍不足。
