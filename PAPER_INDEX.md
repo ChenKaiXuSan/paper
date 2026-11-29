@@ -49,6 +49,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-11-30 | 2026 | [MoViD: View-Invariant 3D Human Pose Estimation via Motion-View Disentanglement](papers/3d-human-pose/2026-movid-motion-view-disentanglement.md) | `skimmed` |
 | 2026-11-25 | 2026 | [Prosthesis-Aware 3D Human Pose Estimation: A Dataset and Benchmark for RSP Users](papers/3d-human-pose/2026-rsp3d-prosthesis-aware-pose-benchmark.md) | `skimmed` |
 | 2026-11-20 | 2026 | [MetricPose: Flexible 3D Human Pose Estimation with Depth and Geometric Cues](papers/3d-human-pose/2026-metricpose-flexible-depth-geometric-cues.md) | `skimmed` |
 | 2026-10-26 | 2026 | [Multi-HMR 2: Multi-Person Camera-Centric Human Detection, Mesh Recovery and Tracking](papers/3d-human-pose/2026-multi-hmr-2-camera-centric-recovery.md) | `skimmed` |
@@ -186,6 +187,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-11-30 | 2026 | [TouchAnnotator: Multi-Source Tactile Supervision with Privileged-View Distillation](papers/sports-biomechanics/2026-touchannotator-privileged-view-distillation.md) | `skimmed` |
 | 2026-11-21 | 2026 | [TouchSight: Bare-Handed Tactile Prediction from Egocentric Video via Generative Visual Augmentation](papers/sports-biomechanics/2026-touchsight-vision-to-tactile-prediction.md) | `skimmed` |
 | 2026-11-20 | 2026 | [Democratizing Ski Safety: Real-Time Turn Segmentation with Smartphone IMU and Causal LSTM Networks](papers/sports-biomechanics/2026-skic-lstm-ski-turn-segmentation.md) | `skimmed` |
 | 2026-11-11 | 2026 | [Quantitative Analysis of Elite Giant Slalom Turn Technique Using Broadcast Video Images and 3D CAD Model Matching](papers/sports-biomechanics/2026-giant-slalom-turn-broadcast-cad-model-matching.md) | `skimmed` |
