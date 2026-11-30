@@ -6,6 +6,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-01 | 2026 | [COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction](papers/global-human-motion/2026-cohere4d-dense-surface-metric-alignment.md) | `skimmed` |
 | 2026-11-27 | 2026 | [ScaleCurve: From Constant Scale to Consistent Motion for World-Space Human Mesh Recovery](papers/global-human-motion/2026-scalecurve-temporal-metric-calibration.md) | `skimmed` |
 | 2026-11-24 | 2026 | [DewHand: Direct Metric World-Space Hand Motion Reconstruction from Egocentric Videos](papers/global-human-motion/2026-dewhand-metric-world-hand-camera.md) | `skimmed` |
 | 2026-11-22 | 2026 | [A Diagnostic Study of World-Space Human Recovery Under High Camera Dynamics](papers/global-human-motion/2026-fastcam-camera-human-scale-mismatch.md) | `skimmed` |
@@ -119,6 +120,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-01 | 2026 | [Driver Behavior Under Traffic Complexity: Variance Decomposition and Cross-Driver Generalization for Driver Monitoring](papers/motion-understanding/2026-driver-traffic-complexity-variance-decomposition.md) | `skimmed` |
 | 2026-11-28 | 2026 | [BST: Badminton Stroke-type Transformer for Skeleton-based Action Recognition in Racket Sports](papers/motion-understanding/2026-bst-racket-sports-stroke-transformer.md) | `skimmed` |
 | 2026-11-27 | 2026 | [Less is More: Compact-Token Masked Feature Prediction for Skeleton Representation Learning](papers/motion-understanding/2026-slim-compact-token-skeleton-representation.md) | `skimmed` |
 | 2026-11-24 | 2026 | [Driver Gaze Target Identification via Gaze Estimation and Structured Driving Scene Understanding](papers/motion-understanding/2026-mfgaze-driver-gaze-target-identification.md) | `skimmed` |

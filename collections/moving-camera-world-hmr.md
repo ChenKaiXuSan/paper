@@ -17,6 +17,8 @@
 
 ## 关键论文
 
+- [COHERE4D](../papers/global-human-motion/2026-cohere4d-dense-surface-metric-alignment.md) — 2026-11-24 预印本：同像素可见人体 mesh 与 scene depth 的密集对应 + RANSAC / 跨帧共识进行无训练公制尺度校准，可选逐帧人体平移修正，不依赖地面接触。Bonn Pi3X 的 ATE 8.70→5.65 cm（3DB anchor），EMDB-2 的 G-MPJPE 相对 HAC 2594.9→1203.9（3DB+VGGT-Ω，仅尺度）。不等于完整相机 SE(3) 或关节姿态修正。
+
 - [ScaleCurve](../papers/global-human-motion/2026-scalecurve-temporal-metric-calibration.md) — 2026-11-25 预印本：从人体脚部与局部地面形成尺度观测，以 Student-t / random-walk 联合优化时变 log-scale，按相机平移增量积分。SLOPER4D 受控消融恒定→时变 ATE 7.52→4.36 m，W-MPJPE 708.12→446.83 mm；保留相机旋转/位移方向，后续人体优化固定相机。
 
 - [Fast-camera world-space scale diagnosis](../papers/global-human-motion/2026-fastcam-camera-human-scale-mismatch.md) — 2026 预印本在 616 段高速移动广播视频中揭示：camera VO 与 camera-relative HMR 各自自洽仍可能因组合尺度不匹配导致世界轨迹漂移；由高置信度脚部静止段闭式估计所有人物共享尺度，在 11 对代理参考中将 W-MPJPE 降至 47.02 cm。**区别：**这是 camera-human scale compatibility correction，不是对 camera R/t 的完整显式优化；滑雪接触不代表静止，必须换约束。
@@ -61,6 +63,8 @@ Everybody Tracking Every Body 补充了一个此前较少被单独讨论的维�
 HTD-Refine 又补充了另一个重要维度：world-HMR 的质量不能只看位置误差。即使 W-MPJPE 较低，人体仍可能存在 jitter、foot sliding、速度和加速度不自然的问题。显式利用 video-grounded velocity / acceleration 约束可以大幅改善这些动态指标，并在多数情况下同步改善 global position accuracy。因此 camera trajectory、人体位置和人体高阶运动动态应作为三个相关但不同的评价层分别报告。
 
 ## 研究空白
+
+- **推断：**COHERE4D 提供 `contact-based scale → dense human-surface scale → time-varying scale → full SE(3) refinement` 的互补比较维度。双360 滑雪可验证 spherical pixel correspondence 和服装/装备污染下的尺度鲁棒性，并以独立 GT 分别检验 camera ATE/RPE 与 G-MPJPE；场景深度不一定比人体模型更可靠，需保留 scale-only 消融。
 
 - **推断：**ScaleCurve 使 `constant scale → robust time-varying scale → full SE(3) correction` 成为必须区分的比较层次。双 360 滑雪需要以雪板/坡面接触、已知装备尺度或多中心几何替代普通脚部地面观测，独立评价 scale drift、camera ATE/RPE、人体 W-MPJPE；时变尺度仍不能修复旋转/方向漂移。
 
