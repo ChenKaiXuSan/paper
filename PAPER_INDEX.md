@@ -6,6 +6,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-02 | 2026 | [Multi-THuMBS: Multi-person Tracking of 3D Human Meshes Beyond Video Shots](papers/global-human-motion/2026-multi-thumbs-cross-shot-mesh-tracking.md) | `skimmed` |
 | 2026-12-01 | 2026 | [COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction](papers/global-human-motion/2026-cohere4d-dense-surface-metric-alignment.md) | `skimmed` |
 | 2026-11-27 | 2026 | [ScaleCurve: From Constant Scale to Consistent Motion for World-Space Human Mesh Recovery](papers/global-human-motion/2026-scalecurve-temporal-metric-calibration.md) | `skimmed` |
 | 2026-11-24 | 2026 | [DewHand: Direct Metric World-Space Hand Motion Reconstruction from Egocentric Videos](papers/global-human-motion/2026-dewhand-metric-world-hand-camera.md) | `skimmed` |
@@ -154,6 +155,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-02 | 2026 | [Fall Risk and Gait Analysis in Community-Dwelling Older Adults using World-Spaced 3D Human Mesh Recovery](papers/medical-ai/2026-world-hmr-community-gait-fall-risk.md) | `skimmed` |
 | 2026-11-29 | 2026 | [Evidence-Aligned Benchmarking and Learning for Medical Video Language Models](papers/medical-ai/2026-medevidu-evidence-aligned-medical-video.md) | `skimmed` |
 | 2026-11-26 | 2026 | [Quantifying Rodda and Graham Gait Classification from 3D Makerless Kinematics derived from a Single-view Video in a Heterogeneous Pediatric Clinical Cohort](papers/medical-ai/2026-rodda-graham-monocular-gait-zscore.md) | `skimmed` |
 | 2026-11-23 | 2026 | [GenGait: A Transformer-Based Model for Human Gait Anomaly Detection and Normative Twin Generation](papers/medical-ai/2026-gengait-normative-twin-anomaly-detection.md) | `skimmed` |
