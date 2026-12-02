@@ -70,6 +70,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-03 | 2026 | [Trust the Ray, Not the Depth: Ray-Lateral Agreement for Multi-View 3D Human Pose Fusion](papers/multiview-geometry/2026-rla-ray-lateral-agreement.md) | `skimmed` |
 | 2026-11-29 | 2026 | [Body of Evidence: Triangulating 3D Human Pose with Geometry-Conditioned Depth](papers/multiview-geometry/2026-boe-geometry-conditioned-depth-triangulation.md) | `skimmed` |
 | 2026-11-25 | 2026 | [MultiCam: On-the-fly Multi-Camera Pose Estimation Using Spatiotemporal Overlaps of Known Objects](papers/multiview-geometry/2026-multicam-spatiotemporal-object-camera-calibration.md) | `skimmed` |
 | 2026-11-23 | 2026 | [Multiview Multi-Person Human Mesh Recovery Under Large Scenes with Occlusions](papers/multiview-geometry/2026-mvmp-hmr-large-scenes-occlusion.md) | `skimmed` |
@@ -191,6 +192,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-03 | 2025 | [AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements](papers/sports-biomechanics/2025-athletepose3d-kinematic-validation.md) | `skimmed` |
 | 2026-11-30 | 2026 | [TouchAnnotator: Multi-Source Tactile Supervision with Privileged-View Distillation](papers/sports-biomechanics/2026-touchannotator-privileged-view-distillation.md) | `skimmed` |
 | 2026-11-21 | 2026 | [TouchSight: Bare-Handed Tactile Prediction from Egocentric Video via Generative Visual Augmentation](papers/sports-biomechanics/2026-touchsight-vision-to-tactile-prediction.md) | `skimmed` |
 | 2026-11-20 | 2026 | [Democratizing Ski Safety: Real-Time Turn Segmentation with Smartphone IMU and Causal LSTM Networks](papers/sports-biomechanics/2026-skic-lstm-ski-turn-segmentation.md) | `skimmed` |
