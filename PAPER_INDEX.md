@@ -6,6 +6,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-04 | 2026 | [Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video](papers/global-human-motion/2026-hic-humans-in-context-sliding-window.md) | `skimmed` |
 | 2026-12-02 | 2026 | [Multi-THuMBS: Multi-person Tracking of 3D Human Meshes Beyond Video Shots](papers/global-human-motion/2026-multi-thumbs-cross-shot-mesh-tracking.md) | `skimmed` |
 | 2026-12-01 | 2026 | [COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction](papers/global-human-motion/2026-cohere4d-dense-surface-metric-alignment.md) | `skimmed` |
 | 2026-11-27 | 2026 | [ScaleCurve: From Constant Scale to Consistent Motion for World-Space Human Mesh Recovery](papers/global-human-motion/2026-scalecurve-temporal-metric-calibration.md) | `skimmed` |
@@ -122,6 +123,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-04 | 2026 | [DiMoP: Diffusion-Driven Motion Representation Learning With Frame-Level Pseudo-Classification for Skeleton-Based Action Recognition](papers/motion-understanding/2026-dimop-diffusion-pseudo-classification.md) | `skimmed` |
 | 2026-12-01 | 2026 | [Driver Behavior Under Traffic Complexity: Variance Decomposition and Cross-Driver Generalization for Driver Monitoring](papers/motion-understanding/2026-driver-traffic-complexity-variance-decomposition.md) | `skimmed` |
 | 2026-11-28 | 2026 | [BST: Badminton Stroke-type Transformer for Skeleton-based Action Recognition in Racket Sports](papers/motion-understanding/2026-bst-racket-sports-stroke-transformer.md) | `skimmed` |
 | 2026-11-27 | 2026 | [Less is More: Compact-Token Masked Feature Prediction for Skeleton Representation Learning](papers/motion-understanding/2026-slim-compact-token-skeleton-representation.md) | `skimmed` |
