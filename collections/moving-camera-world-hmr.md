@@ -17,6 +17,8 @@
 
 ## 关键论文
 
+- [Jojo4D](../papers/multiview-geometry/2026-jojo4d-dynamic-bundle-adjustment.md) — 2026-11-27 预印本：ARROW 初始化、RoMa v2 同时刻动态/静态匹配与跨时刻静态 track 联合 BA，显式优化固定 pinhole 内参与逐帧外参。七数据集 373 片段的平均 RPE-R/RPE-t 为 0.36°/0.54°；F1@5 cm 为 91.5%（相似对齐）。不同于纯静态背景 BA，运动点也参与同刻相机约束，但尚无显式人体结构或骨架验证。
+
 - [COHERE4D](../papers/global-human-motion/2026-cohere4d-dense-surface-metric-alignment.md) — 2026-11-24 预印本：同像素可见人体 mesh 与 scene depth 的密集对应 + RANSAC / 跨帧共识进行无训练公制尺度校准，可选逐帧人体平移修正，不依赖地面接触。Bonn Pi3X 的 ATE 8.70→5.65 cm（3DB anchor），EMDB-2 的 G-MPJPE 相对 HAC 2594.9→1203.9（3DB+VGGT-Ω，仅尺度）。不等于完整相机 SE(3) 或关节姿态修正。
 
 - [ScaleCurve](../papers/global-human-motion/2026-scalecurve-temporal-metric-calibration.md) — 2026-11-25 预印本：从人体脚部与局部地面形成尺度观测，以 Student-t / random-walk 联合优化时变 log-scale，按相机平移增量积分。SLOPER4D 受控消融恒定→时变 ATE 7.52→4.36 m，W-MPJPE 708.12→446.83 mm；保留相机旋转/位移方向，后续人体优化固定相机。
@@ -63,6 +65,8 @@ Everybody Tracking Every Body 补充了一个此前较少被单独讨论的维�
 HTD-Refine 又补充了另一个重要维度：world-HMR 的质量不能只看位置误差。即使 W-MPJPE 较低，人体仍可能存在 jitter、foot sliding、速度和加速度不自然的问题。显式利用 video-grounded velocity / acceleration 约束可以大幅改善这些动态指标，并在多数情况下同步改善 global position accuracy。因此 camera trajectory、人体位置和人体高阶运动动态应作为三个相关但不同的评价层分别报告。
 
 ## 研究空白
+
+- **推断：**Jojo4D 将 `static-only camera BA → synchronous dynamic+static BA → explicit human-structure-aware BA` 区分为更清晰的对照。双 360° 应把同刻人体对应与跨时刻背景对应分开，不把运动关节作为静态点；增加球面投影、骨长/装备尺度及可靠性，独立评价相机 ATE/RPE、绝对尺度与人体 W-MPJPE。原方法的固定 pinhole、同步假设及低共视/高速失效需单独测试。
 
 - **推断：**COHERE4D 提供 `contact-based scale → dense human-surface scale → time-varying scale → full SE(3) refinement` 的互补比较维度。双360 滑雪可验证 spherical pixel correspondence 和服装/装备污染下的尺度鲁棒性，并以独立 GT 分别检验 camera ATE/RPE 与 G-MPJPE；场景深度不一定比人体模型更可靠，需保留 scale-only 消融。
 
