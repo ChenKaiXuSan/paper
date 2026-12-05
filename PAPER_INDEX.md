@@ -108,6 +108,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-06 | 2026 | [LoP3R: Long Sequence Panoramic 3D Reconstruction](papers/360-vision/2026-lop3r-panoramic-pose-graph.md) | `skimmed` |
 | 2026-11-28 | 2026 | [CoSphere-SLAM: Multi-Agent Panoramic Gaussian Splatting SLAM with Spherical Loop Closure](papers/360-vision/2026-cosphere-slam-multi-agent-panoramic.md) | `skimmed` |
 | 2026-11-26 | 2026 | [GeoPano: Towards Geometrically Accurate 3D Reconstruction from a Single Panorama](papers/360-vision/2026-geopano-spherical-ray-attention.md) | `skimmed` |
 | 2026-11-18 | 2026 | [OmniVLoc: Topo-metric Visual Localization for Omnidirectional Cameras](papers/360-vision/2026-omnivloc-topometric-omnidirectional-localization.md) | `skimmed` |
@@ -124,6 +125,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-06 | 2026 | [What's the Catch? Evaluating Temporal Consistency in Vision-Language Models](papers/motion-understanding/2026-timecatch-vlm-temporal-consistency.md) | `skimmed` |
 | 2026-12-04 | 2026 | [DiMoP: Diffusion-Driven Motion Representation Learning With Frame-Level Pseudo-Classification for Skeleton-Based Action Recognition](papers/motion-understanding/2026-dimop-diffusion-pseudo-classification.md) | `skimmed` |
 | 2026-12-01 | 2026 | [Driver Behavior Under Traffic Complexity: Variance Decomposition and Cross-Driver Generalization for Driver Monitoring](papers/motion-understanding/2026-driver-traffic-complexity-variance-decomposition.md) | `skimmed` |
 | 2026-11-28 | 2026 | [BST: Badminton Stroke-type Transformer for Skeleton-based Action Recognition in Racket Sports](papers/motion-understanding/2026-bst-racket-sports-stroke-transformer.md) | `skimmed` |

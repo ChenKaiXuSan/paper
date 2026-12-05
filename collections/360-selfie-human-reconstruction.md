@@ -15,6 +15,8 @@
 
 ## 关键论文
 
+- [LoP3R](../papers/360-vision/2026-lop3r-panoramic-pose-graph.md) — 2026-12-02 预印本：将每帧全景建模为单一 SE(3) 节点，同中心虚拟视角由固定旋转派生，保留各视角相对运动边并执行全局优化；相同 DA3 backbone 下 PanoCity ATE 17.658→5.460 m（RIGOR→LoP3R，Sim(3) 对齐）。**推断：**补充 chunk-level → per-panorama hard-constraint graph 路线；双物理相机各自设节点，另加跨相机/人体因子，不应共享中心。原方法 mask 动态人体且未恢复绝对尺度。
+
 - [CoSphere-SLAM](../papers/360-vision/2026-cosphere-slam-multi-agent-panoramic.md) — 2026-11-17 预印本：六面同中心局部跟踪 + SO(3) 球面回环 + 全局 Sim(3) cycle consensus + 逐关键帧尺度图与球面 Gaussian/SE(3) refinement；Holo360D 测试 ATE 0.150→0.082 m（Single→Multi），无逐关键帧尺度为 0.144 m。另在 360Loc 18 条独立日夜轨迹验证跨 session 合并。
 - [SAM 3D Body](../papers/3d-human-pose/2026-sam-3d-body.md) — 可作为每个 perspective view 的单目人体恢复前端。
 - [FISHnCHIPS: fisheye projection comparison](../papers/360-vision/2025-fisheye-projection-fishnchips.md) — ICRA 2025 使用 7 人、56 序列、202,240 张 fisheye 图像检验 MeTRAbs 的 pinhole、double-sphere、equidistant/cylindrical 和自适应投影，定量说明大 FoV 人体的局部/绝对误差并不总随投影选择同向变化。
