@@ -71,6 +71,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-07 | 2026 | [A Pose-only Geometric Constraint for Multi-Camera Pose Adjustment](papers/multiview-geometry/2026-mcpa-pose-only-camera-adjustment.md) | `skimmed` |
 | 2026-12-05 | 2026 | [Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes](papers/multiview-geometry/2026-jojo4d-dynamic-bundle-adjustment.md) | `skimmed` |
 | 2026-12-03 | 2026 | [Trust the Ray, Not the Depth: Ray-Lateral Agreement for Multi-View 3D Human Pose Fusion](papers/multiview-geometry/2026-rla-ray-lateral-agreement.md) | `skimmed` |
 | 2026-11-29 | 2026 | [Body of Evidence: Triangulating 3D Human Pose with Geometry-Conditioned Depth](papers/multiview-geometry/2026-boe-geometry-conditioned-depth-triangulation.md) | `skimmed` |
@@ -198,6 +199,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-07 | 2026 | [Dynamics Computation of Soft-Rigid Hybrid-Link System and Its Application to Motion Analysis of an Athlete Wearing Sport Prosthesis](papers/sports-biomechanics/2026-soft-rigid-hybrid-link-sport-prosthesis.md) | `skimmed` |
 | 2026-12-03 | 2025 | [AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements](papers/sports-biomechanics/2025-athletepose3d-kinematic-validation.md) | `skimmed` |
 | 2026-11-30 | 2026 | [TouchAnnotator: Multi-Source Tactile Supervision with Privileged-View Distillation](papers/sports-biomechanics/2026-touchannotator-privileged-view-distillation.md) | `skimmed` |
 | 2026-11-21 | 2026 | [TouchSight: Bare-Handed Tactile Prediction from Egocentric Video via Generative Visual Augmentation](papers/sports-biomechanics/2026-touchsight-vision-to-tactile-prediction.md) | `skimmed` |
