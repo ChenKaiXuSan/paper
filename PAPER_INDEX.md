@@ -71,6 +71,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-08 | 2026 | [Syn4D: A Multiview Synthetic 4D Dataset](papers/multiview-geometry/2026-syn4d-multiview-synthetic-dataset.md) | `skimmed` |
 | 2026-12-07 | 2026 | [A Pose-only Geometric Constraint for Multi-Camera Pose Adjustment](papers/multiview-geometry/2026-mcpa-pose-only-camera-adjustment.md) | `skimmed` |
 | 2026-12-05 | 2026 | [Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes](papers/multiview-geometry/2026-jojo4d-dynamic-bundle-adjustment.md) | `skimmed` |
 | 2026-12-03 | 2026 | [Trust the Ray, Not the Depth: Ray-Lateral Agreement for Multi-View 3D Human Pose Fusion](papers/multiview-geometry/2026-rla-ray-lateral-agreement.md) | `skimmed` |
@@ -162,6 +163,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-08 | 2026 | [DiaSeg: Diagonal Segment Extraction from DTW Paths for Interpretable Gait Analysis](papers/medical-ai/2026-diaseg-dtw-gait-alignment.md) | `skimmed` |
 | 2026-12-05 | 2026 | [Individual step and participant mean validation of Gaitly's smartphone video-based gait analysis system](papers/medical-ai/2026-gaitly-step-participant-validation.md) | `skimmed` |
 | 2026-12-02 | 2026 | [Fall Risk and Gait Analysis in Community-Dwelling Older Adults using World-Spaced 3D Human Mesh Recovery](papers/medical-ai/2026-world-hmr-community-gait-fall-risk.md) | `skimmed` |
 | 2026-11-29 | 2026 | [Evidence-Aligned Benchmarking and Learning for Medical Video Language Models](papers/medical-ai/2026-medevidu-evidence-aligned-medical-video.md) | `skimmed` |
