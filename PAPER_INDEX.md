@@ -6,6 +6,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-09 | 2026 | [Kinematics-Enhanced Global Human Motion Capture with a Moving Monocular Camera and Sparse Inertial Sensors](papers/global-human-motion/2026-kinematics-enhanced-visual-inertial-global-mocap.md) | `skimmed` |
 | 2026-12-04 | 2026 | [Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video](papers/global-human-motion/2026-hic-humans-in-context-sliding-window.md) | `skimmed` |
 | 2026-12-02 | 2026 | [Multi-THuMBS: Multi-person Tracking of 3D Human Meshes Beyond Video Shots](papers/global-human-motion/2026-multi-thumbs-cross-shot-mesh-tracking.md) | `skimmed` |
 | 2026-12-01 | 2026 | [COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction](papers/global-human-motion/2026-cohere4d-dense-surface-metric-alignment.md) | `skimmed` |
@@ -127,6 +128,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-09 | 2026 | [Crafting the Difference, Grounding the Evidence: Discriminative Concept Learning for Zero-Shot Skeleton Action Recognition](papers/motion-understanding/2026-craft-discriminative-concept-skeleton-action.md) | `skimmed` |
 | 2026-12-06 | 2026 | [What's the Catch? Evaluating Temporal Consistency in Vision-Language Models](papers/motion-understanding/2026-timecatch-vlm-temporal-consistency.md) | `skimmed` |
 | 2026-12-04 | 2026 | [DiMoP: Diffusion-Driven Motion Representation Learning With Frame-Level Pseudo-Classification for Skeleton-Based Action Recognition](papers/motion-understanding/2026-dimop-diffusion-pseudo-classification.md) | `skimmed` |
 | 2026-12-01 | 2026 | [Driver Behavior Under Traffic Complexity: Variance Decomposition and Cross-Driver Generalization for Driver Monitoring](papers/motion-understanding/2026-driver-traffic-complexity-variance-decomposition.md) | `skimmed` |
