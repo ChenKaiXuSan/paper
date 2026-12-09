@@ -6,6 +6,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-10 | 2026 | [Map-Mono-Ego: Map-Grounded Global Human Pose Estimation from Monocular Egocentric Video](papers/global-human-motion/2026-map-mono-ego-map-grounded-motion.md) | `skimmed` |
 | 2026-12-09 | 2026 | [Kinematics-Enhanced Global Human Motion Capture with a Moving Monocular Camera and Sparse Inertial Sensors](papers/global-human-motion/2026-kinematics-enhanced-visual-inertial-global-mocap.md) | `skimmed` |
 | 2026-12-04 | 2026 | [Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video](papers/global-human-motion/2026-hic-humans-in-context-sliding-window.md) | `skimmed` |
 | 2026-12-02 | 2026 | [Multi-THuMBS: Multi-person Tracking of 3D Human Meshes Beyond Video Shots](papers/global-human-motion/2026-multi-thumbs-cross-shot-mesh-tracking.md) | `skimmed` |
@@ -203,6 +204,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-10 | 2026 | [Nordic Skiing Dataset (NSD): A Pose Estimation Dataset for Performance Feedback in Cross Country Skiing](papers/sports-biomechanics/2026-nordic-skiing-dataset.md) | `skimmed` |
 | 2026-12-07 | 2026 | [Dynamics Computation of Soft-Rigid Hybrid-Link System and Its Application to Motion Analysis of an Athlete Wearing Sport Prosthesis](papers/sports-biomechanics/2026-soft-rigid-hybrid-link-sport-prosthesis.md) | `skimmed` |
 | 2026-12-03 | 2025 | [AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements](papers/sports-biomechanics/2025-athletepose3d-kinematic-validation.md) | `skimmed` |
 | 2026-11-30 | 2026 | [TouchAnnotator: Multi-Source Tactile Supervision with Privileged-View Distillation](papers/sports-biomechanics/2026-touchannotator-privileged-view-distillation.md) | `skimmed` |
