@@ -6,6 +6,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-11 | 2026 | [EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos](papers/global-human-motion/2026-egom3-egocentric-multihuman-mesh.md) | `skimmed` |
 | 2026-12-10 | 2026 | [Map-Mono-Ego: Map-Grounded Global Human Pose Estimation from Monocular Egocentric Video](papers/global-human-motion/2026-map-mono-ego-map-grounded-motion.md) | `skimmed` |
 | 2026-12-09 | 2026 | [Kinematics-Enhanced Global Human Motion Capture with a Moving Monocular Camera and Sparse Inertial Sensors](papers/global-human-motion/2026-kinematics-enhanced-visual-inertial-global-mocap.md) | `skimmed` |
 | 2026-12-04 | 2026 | [Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video](papers/global-human-motion/2026-hic-humans-in-context-sliding-window.md) | `skimmed` |
@@ -129,6 +130,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-11 | 2026 | [Do Absolute Head-Pose Angles Help Fatigue Detection on Unseen Recordings and Drivers?](papers/motion-understanding/2026-headpose-fatigue-grouped-evaluation.md) | `skimmed` |
 | 2026-12-09 | 2026 | [Crafting the Difference, Grounding the Evidence: Discriminative Concept Learning for Zero-Shot Skeleton Action Recognition](papers/motion-understanding/2026-craft-discriminative-concept-skeleton-action.md) | `skimmed` |
 | 2026-12-06 | 2026 | [What's the Catch? Evaluating Temporal Consistency in Vision-Language Models](papers/motion-understanding/2026-timecatch-vlm-temporal-consistency.md) | `skimmed` |
 | 2026-12-04 | 2026 | [DiMoP: Diffusion-Driven Motion Representation Learning With Frame-Level Pseudo-Classification for Skeleton-Based Action Recognition](papers/motion-understanding/2026-dimop-diffusion-pseudo-classification.md) | `skimmed` |
