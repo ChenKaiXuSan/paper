@@ -17,6 +17,8 @@
 
 ## 关键论文
 
+- [PD-GaitState](../papers/medical-ai/2026-pd-gaitstate-treatment-response.md) — 2026 npj Parkinson's Disease：患者内治疗对照构建连续运动轴，冻结后在 CARE-PD 六队列（266 人）及前瞻性 21 人验证；外部仅从 SMPL 输入，超出 MDC 的改善检出优势未确立。**推断：**补充从横断面分类/严重度到 treatment-responsive longitudinal biomarker 的路线；ASD 需独立配对队列及重复测量验证。
+
 - [GenGait](../papers/medical-ai/2026-gengait-normative-twin-anomaly-detection.md) — 2026 arXiv label-free joint-level anomaly detection + conditional normative twin；150 名健康成人训练、10 名健康成人模拟 7 类异常进行验证。须警惕正常化重建擦除真实病理信号，且缺真实患者验证。
 
 - [Video pose estimation vs markerless motion capture in knee OA](../papers/medical-ai/2026-video-pose-estimation-knee-oa.md) — 临床视频姿态测量有效性。
