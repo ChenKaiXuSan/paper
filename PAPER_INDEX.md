@@ -114,6 +114,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-13 | 2026 | [Geometry and Gradient-based Partitioning for Panoramic Outdoor Reconstruction](papers/360-vision/2026-panolog-geometry-gradient-partitioning.md) | `skimmed` |
 | 2026-12-06 | 2026 | [LoP3R: Long Sequence Panoramic 3D Reconstruction](papers/360-vision/2026-lop3r-panoramic-pose-graph.md) | `skimmed` |
 | 2026-11-28 | 2026 | [CoSphere-SLAM: Multi-Agent Panoramic Gaussian Splatting SLAM with Spherical Loop Closure](papers/360-vision/2026-cosphere-slam-multi-agent-panoramic.md) | `skimmed` |
 | 2026-11-26 | 2026 | [GeoPano: Towards Geometrically Accurate 3D Reconstruction from a Single Panorama](papers/360-vision/2026-geopano-spherical-ray-attention.md) | `skimmed` |
@@ -131,6 +132,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-13 | 2026 | [Two-Stage Multi-Modal Fusion with Adaptive Alignment for Action Quality Assessment](papers/motion-understanding/2026-dualalign-multimodal-action-quality.md) | `skimmed` |
 | 2026-12-11 | 2026 | [Do Absolute Head-Pose Angles Help Fatigue Detection on Unseen Recordings and Drivers?](papers/motion-understanding/2026-headpose-fatigue-grouped-evaluation.md) | `skimmed` |
 | 2026-12-09 | 2026 | [Crafting the Difference, Grounding the Evidence: Discriminative Concept Learning for Zero-Shot Skeleton Action Recognition](papers/motion-understanding/2026-craft-discriminative-concept-skeleton-action.md) | `skimmed` |
 | 2026-12-06 | 2026 | [What's the Catch? Evaluating Temporal Consistency in Vision-Language Models](papers/motion-understanding/2026-timecatch-vlm-temporal-consistency.md) | `skimmed` |
