@@ -56,6 +56,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-14 | 2021 | [CanonPose: Self-Supervised Monocular 3D Human Pose Estimation in the Wild](papers/3d-human-pose/2021-canonpose-multiview-self-supervision.md) | `skimmed` |
 | 2026-11-30 | 2026 | [MoViD: View-Invariant 3D Human Pose Estimation via Motion-View Disentanglement](papers/3d-human-pose/2026-movid-motion-view-disentanglement.md) | `skimmed` |
 | 2026-11-25 | 2026 | [Prosthesis-Aware 3D Human Pose Estimation: A Dataset and Benchmark for RSP Users](papers/3d-human-pose/2026-rsp3d-prosthesis-aware-pose-benchmark.md) | `skimmed` |
 | 2026-11-20 | 2026 | [MetricPose: Flexible 3D Human Pose Estimation with Depth and Geometric Cues](papers/3d-human-pose/2026-metricpose-flexible-depth-geometric-cues.md) | `skimmed` |
@@ -210,6 +211,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-14 | 2026 | [Markerless pose estimation in badminton: Limited kinematic accuracy but opportunities for consistent pattern detection for in situ performance analysis](papers/sports-biomechanics/2026-badminton-markerless-kinematic-validity.md) | `skimmed` |
 | 2026-12-10 | 2026 | [Nordic Skiing Dataset (NSD): A Pose Estimation Dataset for Performance Feedback in Cross Country Skiing](papers/sports-biomechanics/2026-nordic-skiing-dataset.md) | `skimmed` |
 | 2026-12-07 | 2026 | [Dynamics Computation of Soft-Rigid Hybrid-Link System and Its Application to Motion Analysis of an Athlete Wearing Sport Prosthesis](papers/sports-biomechanics/2026-soft-rigid-hybrid-link-sport-prosthesis.md) | `skimmed` |
 | 2026-12-03 | 2025 | [AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements](papers/sports-biomechanics/2025-athletepose3d-kinematic-validation.md) | `skimmed` |
