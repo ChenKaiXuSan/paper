@@ -76,6 +76,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-15 | 2026 | [A Reproducible Multi-Camera Framework for Synchronized Video Acquisition, Calibration, 3D Human Pose Reconstruction, and Markerless Gait Analysis](papers/multiview-geometry/2026-camm-multicamera-markerless-gait-framework.md) | `skimmed` |
 | 2026-12-08 | 2026 | [Syn4D: A Multiview Synthetic 4D Dataset](papers/multiview-geometry/2026-syn4d-multiview-synthetic-dataset.md) | `skimmed` |
 | 2026-12-07 | 2026 | [A Pose-only Geometric Constraint for Multi-Camera Pose Adjustment](papers/multiview-geometry/2026-mcpa-pose-only-camera-adjustment.md) | `skimmed` |
 | 2026-12-05 | 2026 | [Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes](papers/multiview-geometry/2026-jojo4d-dynamic-bundle-adjustment.md) | `skimmed` |
@@ -133,6 +134,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-15 | 2027 | [NeuroPath: Brain-Inspired Dual-Pathway Graph Convolutional Networks for Skeleton-Based Action Recognition](papers/motion-understanding/2027-neuropath-dual-pathway-gcn.md) | `skimmed` |
 | 2026-12-13 | 2026 | [Two-Stage Multi-Modal Fusion with Adaptive Alignment for Action Quality Assessment](papers/motion-understanding/2026-dualalign-multimodal-action-quality.md) | `skimmed` |
 | 2026-12-11 | 2026 | [Do Absolute Head-Pose Angles Help Fatigue Detection on Unseen Recordings and Drivers?](papers/motion-understanding/2026-headpose-fatigue-grouped-evaluation.md) | `skimmed` |
 | 2026-12-09 | 2026 | [Crafting the Difference, Grounding the Evidence: Discriminative Concept Learning for Zero-Shot Skeleton Action Recognition](papers/motion-understanding/2026-craft-discriminative-concept-skeleton-action.md) | `skimmed` |
