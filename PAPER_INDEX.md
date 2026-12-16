@@ -6,6 +6,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-17 | 2026 | [One-Stage Absolute Human Mesh Recovery](papers/global-human-motion/2026-one-stage-absolute-human-mesh-recovery.md) | `skimmed` |
 | 2026-12-12 | 2026 | [Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory](papers/global-human-motion/2026-dwell3r-spatiotemporal-memory.md) | `skimmed` |
 | 2026-12-11 | 2026 | [EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos](papers/global-human-motion/2026-egom3-egocentric-multihuman-mesh.md) | `skimmed` |
 | 2026-12-10 | 2026 | [Map-Mono-Ego: Map-Grounded Global Human Pose Estimation from Monocular Egocentric Video](papers/global-human-motion/2026-map-mono-ego-map-grounded-motion.md) | `skimmed` |
@@ -174,6 +175,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-17 | 2026 | [Measurement properties of camera-based markerless motion capture for clinical gait analysis: an umbrella review and evidence map](papers/medical-ai/2026-markerless-gait-clinical-umbrella-review.md) | `skimmed` |
 | 2026-12-12 | 2026 | [Computer vision-derived gait-state tracking of acute treatment response in Parkinson’s disease: external and prospective validation](papers/medical-ai/2026-pd-gaitstate-treatment-response.md) | `skimmed` |
 | 2026-12-08 | 2026 | [DiaSeg: Diagonal Segment Extraction from DTW Paths for Interpretable Gait Analysis](papers/medical-ai/2026-diaseg-dtw-gait-alignment.md) | `skimmed` |
 | 2026-12-05 | 2026 | [Individual step and participant mean validation of Gaitly's smartphone video-based gait analysis system](papers/medical-ai/2026-gaitly-step-participant-validation.md) | `skimmed` |
