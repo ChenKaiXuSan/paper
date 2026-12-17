@@ -57,6 +57,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-18 | 2026 | [High-Speed Human Reconstruction with Events and Frames](papers/3d-human-pose/2026-high-speed-human-reconstruction-events-frames.md) | `skimmed` |
 | 2026-12-14 | 2021 | [CanonPose: Self-Supervised Monocular 3D Human Pose Estimation in the Wild](papers/3d-human-pose/2021-canonpose-multiview-self-supervision.md) | `skimmed` |
 | 2026-11-30 | 2026 | [MoViD: View-Invariant 3D Human Pose Estimation via Motion-View Disentanglement](papers/3d-human-pose/2026-movid-motion-view-disentanglement.md) | `skimmed` |
 | 2026-11-25 | 2026 | [Prosthesis-Aware 3D Human Pose Estimation: A Dataset and Benchmark for RSP Users](papers/3d-human-pose/2026-rsp3d-prosthesis-aware-pose-benchmark.md) | `skimmed` |
@@ -175,6 +176,7 @@
 
 | 阅读日期 | 年份 | 论文 | 状态 |
 | --- | ---: | --- | --- |
+| 2026-12-18 | 2026 | [A Multi-View Video Dataset for Pediatric Gait Assessment](papers/medical-ai/2026-childgait-mv-pediatric-gait-dataset.md) | `skimmed` |
 | 2026-12-17 | 2026 | [Measurement properties of camera-based markerless motion capture for clinical gait analysis: an umbrella review and evidence map](papers/medical-ai/2026-markerless-gait-clinical-umbrella-review.md) | `skimmed` |
 | 2026-12-12 | 2026 | [Computer vision-derived gait-state tracking of acute treatment response in Parkinson’s disease: external and prospective validation](papers/medical-ai/2026-pd-gaitstate-treatment-response.md) | `skimmed` |
 | 2026-12-08 | 2026 | [DiaSeg: Diagonal Segment Extraction from DTW Paths for Interpretable Gait Analysis](papers/medical-ai/2026-diaseg-dtw-gait-alignment.md) | `skimmed` |
